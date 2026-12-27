@@ -1,40 +1,5 @@
 [
   {
-    "id": "25658",
-    "title": "『いつめん最高』目指せ最前列！席替えバトル＜12月＞",
-    "url": "https://mixch.tv/live/event/25658",
-    "start": "2026/12/19 12:00",
-    "end": "2026/12/27 20:00"
-  },
-  {
-    "id": "25616",
-    "title": "女子高生ミスコン2027 スタートダッシュ#0",
-    "url": "https://mixch.tv/live/event/25616",
-    "start": "2026/12/18 18:00",
-    "end": "2026/12/27 21:00"
-  },
-  {
-    "id": "25617",
-    "title": "JCミスコン2027 スタートダッシュ#0",
-    "url": "https://mixch.tv/live/event/25617",
-    "start": "2026/12/18 18:00",
-    "end": "2026/12/27 21:00"
-  },
-  {
-    "id": "25618",
-    "title": "男子高生,男子中学生ミスターコン2027 スタートダッシュ#0",
-    "url": "https://mixch.tv/live/event/25618",
-    "start": "2026/12/18 18:00",
-    "end": "2026/12/27 21:00"
-  },
-  {
-    "id": "25629",
-    "title": "Miss Pop Girl Season5本選スタートダッシュ",
-    "url": "https://mixch.tv/live/event/25629",
-    "start": "2026/12/14 18:00",
-    "end": "2026/12/27 22:00"
-  },
-  {
     "id": "25108",
     "title": "#キャンアワ2027 ｜ CampusAward 2027  ＜本予選＞ 本選",
     "url": "https://mixch.tv/live/event/25108",
@@ -483,6 +448,13 @@
     "end": "2027/01/01 24:00"
   },
   {
+    "id": "25681",
+    "title": "かわいいお酒じゃだめですか？🥺💞",
+    "url": "https://mixch.tv/live/event/25681",
+    "start": "2026/12/27 12:00",
+    "end": "2027/01/02 24:00"
+  },
+  {
     "id": "25352",
     "title": "Men's Model Audition Vol.3 ステージ2",
     "url": "https://mixch.tv/live/event/25352",
@@ -621,5 +593,12 @@
     "url": "https://mixch.tv/live/event/25248",
     "start": "2026/11/01 12:00",
     "end": "2027/01/31 24:00"
+  },
+  {
+    "id": "25735",
+    "title": "アイドリーム合同 若手育成プロジェクト",
+    "url": "https://mixch.tv/live/event/25735",
+    "start": "2026/12/27 18:00",
+    "end": "2027/02/08 22:00"
   }
 ]
