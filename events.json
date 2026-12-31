@@ -1,19 +1,5 @@
 [
   {
-    "id": "25654",
-    "title": "美少女図鑑 2026 - Princess決定戦 - FINALステージ",
-    "url": "https://mixch.tv/live/event/25654",
-    "start": "2026/12/29 12:00",
-    "end": "2026/12/31 20:00"
-  },
-  {
-    "id": "25519",
-    "title": "美少女図鑑ヒロイン <2026年12月>",
-    "url": "https://mixch.tv/live/event/25519",
-    "start": "2026/12/01 18:00",
-    "end": "2026/12/31 20:00"
-  },
-  {
     "id": "25652",
     "title": "美少女図鑑 2026 - Queen決定戦 - FINALステージ",
     "url": "https://mixch.tv/live/event/25652",
@@ -383,6 +369,13 @@
     "url": "https://mixch.tv/live/event/25552",
     "start": "2026/12/28 18:00",
     "end": "2027/01/11 24:00"
+  },
+  {
+    "id": "25422",
+    "title": "GOLDEN EGG PROJECT ＜CHALLENGE 4＞",
+    "url": "https://mixch.tv/live/event/25422",
+    "start": "2026/12/31 18:00",
+    "end": "2027/01/13 24:00"
   },
   {
     "id": "25643",
